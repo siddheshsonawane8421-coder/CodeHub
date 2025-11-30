@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f1420;
+    color: cyan;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1b223d;
+    padding: 20px;
+    text-align: center;
+}
+
+header a {
+    color: cyan;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin: 30px;
+}
+
+.hero div {
+    flex: 1 1 300px;
+    margin: 10px;
+}
+
+.hero img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.menu .buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.menu .buttons button {
+    background: #1b223d;
+    color: cyan;
+    padding: 15px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    min-width: 150px;
+    transition: 0.3s;
+}
+
+.menu .buttons button:hover,
+.menu .buttons .active-btn {
+    background: cyan;
+    color: black;
+}
+
+.detail-section {
+    margin: 30px;
+}
+
+.detail-section h2, .detail-section h3 {
+    color: cyan;
+}
